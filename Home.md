@@ -19,7 +19,7 @@ The project addresses three main questions:
 
 ### Wiki Pages
 * [[Readings]]
-* [[Meeting-Minutes]]
+* [[Meeting Minutes]]
 
 ### Tools & Resources
 * BEDE HPC
