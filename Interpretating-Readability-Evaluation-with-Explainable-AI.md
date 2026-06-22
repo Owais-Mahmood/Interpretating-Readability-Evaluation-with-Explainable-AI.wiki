@@ -18,8 +18,8 @@ The project addresses three main questions:
 | Intern | Owais Mahmood |
 
 ### Wiki Pages
-* Readings
-* Meeting Minutes
+* [[Readings]]
+* [[Meeting-Minutes]]
 
 ### Tools & Resources
 * BEDE HPC
