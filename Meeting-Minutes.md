@@ -17,3 +17,4 @@ Was introduced me to the iDEM project and its consortium of partners, giving me 
 ### Actions
 * Set up a GitHub for the project to track progress, reading notes, and meeting minutes
 * Read the paper: Reading Between the Lines: A dataset and a study on why some texts... and make notes (will be logged on the GitHub Wiki under [[Reading Materials]])
+* Request a HPC account
