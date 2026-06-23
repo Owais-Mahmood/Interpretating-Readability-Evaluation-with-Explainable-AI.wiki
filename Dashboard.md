@@ -18,7 +18,7 @@ The project addresses three main questions:
 | Intern | Owais Mahmood |
 
 ### Wiki Pages
-* [[Readings]]
+* [[Reading Materials]]
 * [[Meeting Minutes]]
 
 ### Tools & Resources
