@@ -10,7 +10,30 @@ LLM-as-judge is where you use a large language model to evaluate text quality, r
 > Can you trust that judgement, and can you explain why it gives the scores it does?
 
 ## Notes
-## Reading Between the Lines: A dataset and a study on why some texts are tougher than others
+### **N**atural **L**anguage **P**rocessing (**NLP**)
+
+NLP is the field of AI that focuses on getting computers to understand, interpret, and work with the human language. It covers a huge range of tasks:
+* Translating languages,
+* Summarising text,
+* Answering questions,
+* Detecting sentiment, and in the case of this project
+* Analysing how complex a piece of text is and what would need to change to simplify it.
+
+To do any of this, a model first needs to convert text into something it can actually process. This starts with:
+* **Tokenisation**: Splitting text into chunks (usually words or parts of words) and
+* **Embeddings**: Which convert those chunks into numbers that capture meaning
+
+Words with similar meanings end up with similar numbers, a bit like giving every word a coordinate on a map where similar words sit closer together.
+
+Modern NLP is dominated by **transformers **; a type of neural network that's particularly good at understanding language because it looks at all the words in a sentence at once rather than one at a time. **BERT **is a specific transformer model pre-trained on massive amounts of text so it already "understands" language before you apply it to a specific task. **Fine-tuning** is then the process of taking that pre-trained model and training it further on your specific dataset so it gets good at your specific task.
+
+When evaluating how well a model performs, two common measures are:
+* **Accuracy **: The percentage of correct predictions, and
+* **F1 Score**: Which is more nuanced. It balances how many correct predictions the model made against how many it missed. F1 matters more when some categories appear far less often than others in the data.
+
+In the context of this project: **sentences from** the **corpora are tokenised and embedded before** the **model analyses** their **complexity**. **mBERT **(the multilingual version of BERT) was fine-tuned on the Scottish Government corpus to predict which simplification strategy a sentence needs, achieving **70% accuracy** and a **72%** weighted **F1 score**. In this case F1 being the more meaningful measure given the imbalance across simplification strategy categories in the dataset.
+
+### Reading Between the Lines: A dataset and a study on why some texts are tougher than others
 **What's it about?**
 
 People with intellectual disabilities have a legal right to access information, but a lot of public text is too complex for them. This paper looks at how we can use AI to understand what makes text hard to read and what needs to change to simplify it.
@@ -37,12 +60,3 @@ For example, in the sentence _"Provide financially sustainable care, giving secu
 **Why it Matters**
 
 This paper is essentially the starting point for the internship. It shows that XAI (specifically IG) can identify complexity triggers that align with what human editors actually do. The project asks whether this can be scaled into a proper evaluation framework, and whether LLMs can do a similar job as judges.
-
-## NLP Research
-
-NLP (Natural Language Processing) is the field of AI that focuses on getting computers to understand, interpret, and work with the human language. It covers a huge range of tasks:
-* Translating languages,
-* Summarising text,
-* Answering questions,
-* Detecting sentiment, and in the case of this project
-* Aanalysing how complex a piece of text is and what would need to change to simplify it.
