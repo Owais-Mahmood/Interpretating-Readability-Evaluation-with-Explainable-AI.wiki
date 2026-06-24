@@ -11,3 +11,31 @@ LLM-as-judge is where you use a large language model to evaluate text quality, r
 
 ## Papers
 ### Reading Between the Lines: A dataset and a study on why some texts are tougher than others
+**What's it about?**
+
+People with intellectual disabilities have a legal right to access information, but a lot of public text is too complex for them. This paper looks at how we can use AI to understand what makes text hard to read and what needs to change to simplify it.
+
+**The Dataset**
+
+They built a dataset from real public documents: things like Scottish Government health leaflets and political manifestos, paired with their "Easy to Read" (E2R) versions. Each sentence pair was annotated with a label describing what kind of simplification was applied. They also came up with 9 macro-strategies for simplification, things like:
+* **Synonymy**: Swapping a complex word for a simpler one
+* **Explanation**: Spelling out something that was implied
+* **Omission**: Cutting out unnecessary words or sentences
+* **Modulation**: Breaking one long sentence into several shorter ones
+* **Syntactic Changes**: Restructuring the grammar of a sentence
+
+**The Model**
+
+They fine-tuned four transformer models (two BERT variants, two RoBERTa variants) to predict which simplification strategy a sentence needs. The best performer was mBERT (multilingual BERT), hitting 70% accuracy; well above the baseline of 24.5%. Interestingly, bigger models didn't automatically do better.
+
+**The XAI Part**
+
+Using Integrated Gradients (via Captum), they looked at which words the model flagged as complex. They then checked whether those same words were removed in the human-simplified versions. Result: 67% of the words the model identified as complex were actually removed by human editors, suggesting the model is picking up on the right signals.
+
+For example, in the sentence _"Provide financially sustainable care, giving security and stability to people and their carers"_ the model flagged _"sustainable"_, _"security"_, and _"stability"_ as the main complexity drivers, while _"and"_, _"to"_, _"their"_ scored near zero.
+
+**Why it Matters**
+
+This paper is essentially the starting point for the internship. It shows that XAI (specifically IG) can identify complexity triggers that align with what human editors actually do. The project asks whether this can be scaled into a proper evaluation framework, and whether LLMs can do a similar job as judges.
+
+### IDK
