@@ -1,4 +1,4 @@
-## Background
+# Background
 Readability and text simplification is about making text easier to read. Think of taking a Wikipedia article and rewriting it in simpler language (that's what Vikidia is; a simpler Wikipedia). The question is: **how do you measure whether a simplified text is actually better or easier?**
 
 The problem is that current ways of evaluating readability are a bit of a black box. They give you a number they but don't tell you why a text is hard or easy to read.
@@ -9,8 +9,8 @@ LLM-as-judge is where you use a large language model to evaluate text quality, r
 
 > Can you trust that judgement, and can you explain why it gives the scores it does?
 
-## Papers
-### Reading Between the Lines: A dataset and a study on why some texts are tougher than others
+# Papers
+## Reading Between the Lines: A dataset and a study on why some texts are tougher than others
 **What's it about?**
 
 People with intellectual disabilities have a legal right to access information, but a lot of public text is too complex for them. This paper looks at how we can use AI to understand what makes text hard to read and what needs to change to simplify it.
@@ -38,4 +38,4 @@ For example, in the sentence _"Provide financially sustainable care, giving secu
 
 This paper is essentially the starting point for the internship. It shows that XAI (specifically IG) can identify complexity triggers that align with what human editors actually do. The project asks whether this can be scaled into a proper evaluation framework, and whether LLMs can do a similar job as judges.
 
-### IDK
+## IDK
