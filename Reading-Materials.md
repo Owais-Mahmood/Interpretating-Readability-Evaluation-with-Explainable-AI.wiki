@@ -31,7 +31,7 @@ When evaluating how well a model performs, two common measures are:
 * **Accuracy**: The percentage of correct predictions, and
 * **F1 Score**: Which is more nuanced. It balances how many correct predictions the model made against how many it missed. F1 matters more when some categories appear far less often than others in the data.
 
-In the context of this project: **sentences from** the **corpora are tokenised and embedded before** the **model analyses** their **complexity**. **mBERT **(the multilingual version of BERT) was fine-tuned on the Scottish Government corpus to predict which simplification strategy a sentence needs, achieving **70% accuracy** and a **72%** weighted **F1 score**. In this case F1 being the more meaningful measure given the imbalance across simplification strategy categories in the dataset.
+In the context of this project: **sentences from** the **corpora are tokenised and embedded before** the **model analyses** their **complexity**. **mBERT**(the multilingual version of BERT) was fine-tuned on the Scottish Government corpus to predict which simplification strategy a sentence needs, achieving **70% accuracy** and a **72%** weighted **F1 score**. In this case F1 being the more meaningful measure given the imbalance across simplification strategy categories in the dataset.
 
 ### Reading Between the Lines: A dataset and a study on why some texts are tougher than others
 **What's it about?**
