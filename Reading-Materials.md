@@ -10,7 +10,7 @@ LLM-as-judge is where you use a large language model to evaluate text quality, r
 > Can you trust that judgement, and can you explain why it gives the scores it does?
 
 ## Notes
-### **N**atural **L**anguage **P**rocessing (**NLP**)
+### Natural Language Processing (NLP)
 
 NLP is the field of AI that focuses on getting computers to understand, interpret, and work with the human language. It covers a huge range of tasks:
 * Translating languages,
