@@ -20,7 +20,7 @@ Was introduced me to the iDEM project and its consortium of partners, giving me 
 * Read the paper: Reading Between the Lines: A dataset and a study on why some texts... and make notes (will be logged on the GitHub Wiki under [[Reading Materials]])
 
 ## 30th June 2026
-**Time**: 15:15 - 16:00
+**Time**: 12:15 - 13:15
 
 **Location**: Laidlaw Ground Floor Group Room 2, University of Leeds
 
