@@ -1,4 +1,4 @@
-## 22 June 2026
+## 22nd June 2026
 **Time**: 15:15 - 16:00
 
 **Location**: Laidlaw Café Nero, University of Leeds
@@ -18,3 +18,12 @@ Was introduced me to the iDEM project and its consortium of partners, giving me 
 * Set up a GitHub for the project to track progress, reading notes, and meeting minutes
 * Request a HPC account
 * Read the paper: Reading Between the Lines: A dataset and a study on why some texts... and make notes (will be logged on the GitHub Wiki under [[Reading Materials]])
+
+## 30th June 2026
+**Time**: 15:15 - 16:00
+
+**Location**: Laidlaw Ground Floor Group Room 2, University of Leeds
+
+**Attendees**: Owais (intern), Nouran Khallaf (PI)
+
+### 
