@@ -26,4 +26,15 @@ Was introduced me to the iDEM project and its consortium of partners, giving me 
 
 **Attendees**: Owais (intern), Nouran Khallaf (PI)
 
-### 
+### NLP Overview
+Nouran gave an overview of core NLP concepts and how they relate to the project, providing context for the explainability and readability evaluation work. The aim was to make sure I understood the reasoning behind tasks before being asked to carry them out, rather than just following instructions without context.
+
+### Repo Updates
+Nouran added the following to the project repo:
+* XAI methods we may use and compare
+* Intern Task 1: Dataset Understanding, Edit Analysis and Strategy Readiness
+* strategy_annotations_template.csv (dataset)
+
+### Actions
+* Review the XAI methods file
+* Work through Task 1: dataset understanding, edit analysis, and strategy readiness, using strategy_annotations_template.csv
