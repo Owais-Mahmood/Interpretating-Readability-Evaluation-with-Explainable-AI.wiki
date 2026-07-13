@@ -57,3 +57,7 @@ The following explainability methods were decided on for comparison:
 * Attention Rollout
 * GradientSHAP
 * AttnLRP
+
+### Actions
+* Begin Task 2 using the four agreed explainability methods above
+* Task 1 formally set aside
