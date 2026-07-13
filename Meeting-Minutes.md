@@ -38,3 +38,22 @@ Nouran added the following to the project repo:
 ### Actions
 * Review the XAI methods file
 * Work through Task 1: dataset understanding, edit analysis, and strategy readiness, using strategy_annotations_template.csv
+
+## 08th July 2026
+**Time**: 16:30 - 17:30
+
+**Location**: Parkinson Building 115, University of Leeds
+
+**Attendees**: Owais (intern), Nouran Khallaf (PI), Serge Sharoff
+
+### Progress on Task 1
+We discussed my progress on Task 1. I had completed 15 out of 23 subtasks, which Nouran said was really good. It was decided that I don't need to finish the remaining subtasks and can move on to Task 2.
+
+### Introduction to Task 2: Comparative Explainability Benchmark for Multi-Label Simplification Classifier
+The aim of Task 2 is to compare different explainability methods applied to a multi-label simplification classifier. Specifically, the task involves explaining the predictions of existing classifiers and checking whether those explanations align with real simplification edits found in the corpus.
+
+The following explainability methods were decided on for comparison:
+* Raw Attention
+* Attention Rollout
+* GradientSHAP
+* AttnLRP
