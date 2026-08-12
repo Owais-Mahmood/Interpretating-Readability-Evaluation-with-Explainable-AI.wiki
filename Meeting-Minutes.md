@@ -63,7 +63,7 @@ The following explainability methods were decided on for comparison:
 * Task 1 formally set aside
 
 ## 21st July 2026
-**Time**: 162:00 - 16:00
+**Time**: 12:00 - 16:00
 
 **Location**: Laidlaw Ground Floor Group Room 3, University of Leeds
 
@@ -85,3 +85,45 @@ Nouran shared resources including a folder containing various explainer versions
 * Begin setting up the Task 2 explainability pipeline
 * Work from the provided explainer folder, implementing only the four agreed methods
 * Use the provided IG notebook as a reference point
+
+## 29th July 2026
+**Time**: 16:20 - 16:30
+
+**Location**: Zoom (Online)
+
+**Attendees**: Owais (intern), Nouran Khallaf (PI)
+
+### Note
+The meeting was cut short after approximately 5 minutes due to a technical issue with Zoom. Ahead of the meeting I sent Nouran a full written progress update on Task 2 covering completed work, results, and blockers. Nouran confirmed to focus on getting the full pipeline working and said she would share an additional model. A follow-up meeting was scheduled for the 05th of August.
+
+## 05th August 2026
+**Time**: 12:30 - 13:00
+
+**Location**: Microsoft Teams (Online)
+
+**Attendees**: Owais (intern), Nouran Khallaf (PI)
+
+### Task 2 Progress Demo
+I demoed the current state of the Task 2 pipeline, including the aligned test pairs and the three completed explainability methods:
+* Integrated Gradients,
+* GradientSHAP, and
+* Raw Attention
+
+Nouran was pleased with the progress.
+
+### Actions Assigned
+Nouran confirmed the following tasks for the coming weeks:
+
+_This Week_:
+* Implement AttnLRP for XLM-R and ME5 models, saving both attribution scores and token-level explanations
+* Adapt the pipeline to work with the fine-tuned Qwen model, documenting any model-specific challenges
+
+_This Week and Next_:
+* Prepare a results table comparing explainability methods across models, including Precision, Recall, F1, AUPRC, deletion/insertion curves, attribution stability, and processing time — both overall and broken down by simplification strategy
+* Prepare visualisations: token-level heatmaps, side-by-side method comparisons, bar charts, radar charts, deletion/insertion curves, strategy-level heatmaps, box plots, and error analysis examples
+
+_Next Week_:
+* Begin drafting the N8 internship report, covering aims, tasks, methods, implementation, results, challenges, and findings. Nouran suggested using Overleaf/LaTeX and offered to show me if needed
+
+### Other
+* Nouran shared a cleaned test set to use going forward
