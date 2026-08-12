@@ -69,7 +69,7 @@ The following explainability methods were decided on for comparison:
 
 **Attendees**: Owais (intern), Nouran Khallaf (PI)
 
-### Task 2 — Conceptual Grounding
+### Task 2: Conceptual Grounding
 Nouran dedicated this session to building understanding of the explainability methods we'll be using in Task 2, rather than jumping straight into implementation. We watched several YouTube videos covering XAI concepts including Integrated Gradients, GradientSHAP, and related techniques. Nouran emphasised the importance of understanding what we're doing and why, not just executing tasks.
 
 ### Pipeline Discussion
