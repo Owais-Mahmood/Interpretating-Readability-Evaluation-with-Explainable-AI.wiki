@@ -61,3 +61,27 @@ The following explainability methods were decided on for comparison:
 ### Actions
 * Begin Task 2 using the four agreed explainability methods above
 * Task 1 formally set aside
+
+## 21st July 2026
+**Time**: 162:00 - 16:00
+
+**Location**: Laidlaw Ground Floor Group Room 3, University of Leeds
+
+**Attendees**: Owais (intern), Nouran Khallaf (PI)
+
+### Task 2 — Conceptual Grounding
+Nouran dedicated this session to building understanding of the explainability methods we'll be using in Task 2, rather than jumping straight into implementation. We watched several YouTube videos covering XAI concepts including Integrated Gradients, GradientSHAP, and related techniques. Nouran emphasised the importance of understanding what we're doing and why, not just executing tasks.
+
+### Pipeline Discussion
+We discussed the Task 2 pipeline and the four agreed explainability methods:
+* Raw Attention
+* Attention Rollout
+* GradientSHAP
+* AttnLRP
+
+Nouran shared resources including a folder containing various explainer versions, with the instruction to implement only the four agreed methods, as well as a notebook for Integrated Gradients applied to another classifier for reference.
+
+### Actions
+* Begin setting up the Task 2 explainability pipeline
+* Work from the provided explainer folder, implementing only the four agreed methods
+* Use the provided IG notebook as a reference point
